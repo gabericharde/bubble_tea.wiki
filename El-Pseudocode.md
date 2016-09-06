@@ -1,5 +1,3 @@
-### The story
-
 # The action
 When user **does action** [ex. clicks BT icon, hotkey, etc]  **scrape current site metadata** [JS] into **archive/storage** [JSON?].
 
