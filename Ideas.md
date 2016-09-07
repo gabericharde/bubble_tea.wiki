@@ -1,0 +1,1 @@
+See [Synaptic JS](http://synaptic.juancazala.com/#/) for possible lightweight neural net implementation.
